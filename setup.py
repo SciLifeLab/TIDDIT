@@ -32,7 +32,7 @@ else:
 
 setup(
     name = 'tiddit',
-    version = '3.9.7',
+    version = '3.10.0',
 
 
     url = "https://github.com/SciLifeLab/TIDDIT",
